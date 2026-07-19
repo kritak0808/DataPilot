@@ -1,223 +1,198 @@
-# DataPilot AI
+<div align="center">
+
+# 🚀 DataPilot AI
+
+### Enterprise AI Data Engineering & Analytics Platform
+
+*Build, orchestrate, govern, analyze, and operationalize data at enterprise scale.*
+
+---
 
 <p align="center">
 
-Enterprise AI Data Engineering & Analytics Platform
-
-From Data Ingestion to Executive Decision Intelligence
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Latest-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
+[![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-336791?logo=postgresql)](https://postgresql.org/)
+[![Redis](https://img.shields.io/badge/Redis-Latest-red?logo=redis)](https://redis.io/)
+[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker)](https://docker.com/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 </p>
 
 ---
 
-## Overview
+**DataPilot AI** is a production-inspired enterprise data platform that brings together modern **data engineering**, **distributed processing**, **AI-powered analytics**, **business intelligence**, **data governance**, and **multi-tenant SaaS management** into a unified cloud-native application.
 
-DataPilot AI is a production-inspired enterprise data platform that unifies modern data engineering, workflow orchestration, distributed analytics, business intelligence, AI-assisted decision making, governance, and SaaS platform management into a single application.
+Designed with enterprise software architecture principles, the platform demonstrates the complete lifecycle of data—from ingestion and transformation to executive analytics, AI-assisted decision making, governance, and operational monitoring.
 
-The platform follows a cloud-native architecture inspired by modern enterprise systems such as Databricks, Snowflake, Microsoft Fabric, Power BI, Apache Airflow, Kafka, Collibra, and modern AI-powered analytics platforms.
-
-Instead of focusing on a single feature, DataPilot AI demonstrates the complete lifecycle of enterprise data operations—from ingestion and transformation to governance, forecasting, executive analytics, and operational monitoring.
+</div>
 
 ---
 
-# Platform Highlights
+# ✨ Why DataPilot AI?
 
-- Enterprise Data Ingestion Platform
-- Visual ETL Pipeline Studio
-- Workflow Orchestration Engine
-- Distributed Spark Processing
-- Real-Time Kafka Streaming
-- AI SQL Copilot
-- Data Quality & Contracts
-- Enterprise Data Governance
-- Metadata & Lineage Management
+Modern organizations often rely on multiple disconnected tools for data ingestion, orchestration, governance, analytics, business intelligence, machine learning, and operations.
+
+DataPilot AI explores how these capabilities can be brought together into a unified platform with a consistent architecture and developer experience.
+
+The project focuses on:
+
+- Enterprise Data Engineering
+- Distributed Compute
+- Workflow Automation
+- AI-Assisted Analytics
 - Executive Business Intelligence
-- Interactive Dashboard Builder
-- AI Decision Intelligence
-- AutoML Platform
-- Forecasting & Explainable AI
-- Multi-Tenant SaaS Platform
-- Marketplace & Developer Portal
-- Enterprise Security
-- FinOps Platform
-- Observability & Operations Center
-- Backup & Disaster Recovery
+- Data Governance & Compliance
+- Decision Intelligence
+- Multi-Tenant SaaS Architecture
+- Production Operations
+- Modern Full Stack Engineering
 
 ---
 
-# Enterprise Modules
+# 🌟 Platform Highlights
 
-## Enterprise Foundation
+## Enterprise Data Engineering
 
-- Authentication
-- RBAC
-- JWT Security
-- Multi-Organization Support
-- Workspace Isolation
-- Audit Logging
-- Notification Framework
-- API Gateway
-
----
-
-## Data Engineering
-
-- Enterprise Data Catalog
-- Dataset Registry
-- Schema Registry
+- Data Catalog
 - Metadata Management
+- ETL Pipelines
+- Workflow Orchestration
+- Dataset Versioning
+- Schema Registry
 - Data Discovery
-- Source Connectors
-- Batch Ingestion
-- Incremental Loads
-- Data Versioning
 
 ---
 
-## Visual ETL Platform
+## Distributed Processing
 
-- Drag-and-Drop Pipeline Builder
-- Pipeline Validation
-- Transform Nodes
-- Join Operations
-- Aggregations
-- Filters
-- Scheduling
-- Pipeline Templates
-- Version Control
-
----
-
-## Workflow Orchestration
-
-- Workflow Engine
-- Job Scheduling
-- Retry Policies
-- Event Triggers
-- Conditional Branching
-- Parent/Child Workflows
-- Dependency Graph
-- Execution Monitoring
-
----
-
-## Distributed Compute
-
-- Spark Job Management
-- Cluster Monitoring
+- Spark-inspired Compute Engine
 - Batch Processing
-- SQL Processing
-- Job History
-- Stage Monitoring
-- Performance Profiling
-- AI Optimization Recommendations
+- Job Scheduling
+- Performance Monitoring
+- Resource Management
 
 ---
 
 ## Real-Time Streaming
 
-- Kafka Topics
-- Consumer Groups
+- Kafka-inspired Streaming
 - Event Processing
+- Consumer Groups
 - Stream Pipelines
-- Dead Letter Queue
-- Watermarks
-- Window Processing
-- Consumer Lag Monitoring
+- Monitoring
+- Dead Letter Queues
 
 ---
 
-## AI SQL Copilot
+## AI Platform
 
-- Natural Language to SQL
-- SQL Optimization
-- AI Query Suggestions
-- Query History
-- Saved Queries
-- Visualization Suggestions
-- Business Glossary Integration
-
----
-
-## Data Quality
-
-- Validation Rules
-- Data Profiling
-- Drift Detection
-- Completeness Checks
-- Freshness Checks
-- Quality Scores
-- Data Contracts
-- Rule Engine
+- AI SQL Copilot
+- Natural Language Analytics
+- Forecasting
+- AutoML
+- Explainable AI
+- Decision Intelligence
 
 ---
 
 ## Governance
 
-- Enterprise Policies
-- Data Lineage
-- PII Detection
-- Classification Engine
-- Compliance Center
-- Risk Register
+- Data Quality
+- Data Contracts
+- Metadata Lineage
+- Compliance
+- PII Classification
+- Risk Management
 - Dataset Certification
-- Access Governance
 
 ---
 
-## Executive Analytics
+## Business Intelligence
 
+- Executive Dashboards
+- KPI Management
 - Dashboard Builder
-- Executive KPIs
-- Interactive Reports
-- Report Scheduling
 - Analytics Studio
-- Visualization Library
-- Executive Scorecards
-- Decision Insights
+- Report Scheduling
+- Interactive Visualizations
 
 ---
 
-## AI Decision Intelligence
+## Enterprise SaaS
 
-- Forecasting
-- AutoML
-- Model Registry
-- Experiment Tracking
-- Explainable AI
-- What-If Analysis
-- Scenario Planning
-- Recommendation Engine
-
----
-
-## SaaS Platform
-
-- Organization Management
-- Subscription Plans
-- Billing
-- API Keys
-- OAuth Applications
-- Marketplace
-- Plugin Registry
+- Multi-Tenant Organizations
+- Subscription Management
 - Developer Portal
+- Marketplace
+- API Keys
+- OAuth
+- Webhooks
 
 ---
 
-## Operations Center
+## Platform Operations
 
-- Observability Dashboard
+- Observability
 - FinOps
 - Incident Management
-- Security Center
-- Backup Management
-- Recovery Operations
-- Health Monitoring
-- SLI/SLO Tracking
+- Backup & Recovery
+- SLI / SLO Monitoring
+- Operations Center
 
 ---
 
-# Technology Stack
+# 🏗 Architecture Overview
+
+```text
+                        ┌────────────────────────────┐
+                        │        Next.js 15 UI       │
+                        │ Enterprise Dashboard Suite │
+                        └──────────────┬─────────────┘
+                                       │
+                              HTTPS / REST APIs
+                                       │
+                        ┌──────────────▼─────────────┐
+                        │     FastAPI API Gateway    │
+                        └──────────────┬─────────────┘
+                                       │
+ ┌─────────────┬──────────────┬─────────┼──────────┬──────────────┐
+ │             │              │         │          │              │
+ ▼             ▼              ▼         ▼          ▼              ▼
+
+ ETL      Workflow      Spark Engine  AI Core   Governance   SaaS Platform
+
+ │             │              │         │          │              │
+ └─────────────┴──────────────┴─────────┴──────────┴──────────────┘
+                              │
+                  PostgreSQL + Redis
+                              │
+                  Object Storage / Files
+```
+
+---
+
+# 🧩 Core Platform Modules
+
+| Domain | Description |
+|---------|-------------|
+| Enterprise Foundation | Authentication, RBAC, Organizations |
+| Data Engineering | Catalog, Metadata, ETL Pipelines |
+| Workflow Engine | Scheduling & Orchestration |
+| Compute Platform | Distributed Processing |
+| Streaming Platform | Event Processing |
+| AI Analytics | AI SQL Copilot |
+| Data Governance | Compliance & Lineage |
+| Business Intelligence | Executive Dashboards |
+| Decision Intelligence | Forecasting & AutoML |
+| SaaS Platform | Billing & Organizations |
+| Operations Center | Monitoring & Observability |
+
+---
+
+# ⚡ Technology Stack
 
 ## Frontend
 
@@ -225,7 +200,7 @@ Instead of focusing on a single feature, DataPilot AI demonstrates the complete 
 - React
 - TypeScript
 - Tailwind CSS
-- ShadCN UI
+- shadcn/ui
 - Framer Motion
 - Recharts
 
@@ -248,172 +223,45 @@ Instead of focusing on a single feature, DataPilot AI demonstrates the complete 
 
 ---
 
-## Data & Streaming
-
-- Apache Spark (Architecture)
-- Apache Kafka (Architecture)
-
----
-
-## AI & Analytics
-
-- OpenAI Ready Architecture
-- Explainable AI Foundation
-- AutoML Foundation
-- Forecasting Foundation
-
----
-
-## DevOps
+## Infrastructure
 
 - Docker
 - Docker Compose
-- GitHub Actions Ready
 
 ---
 
-# High-Level Architecture
+## Data Platform
 
-```
-                    ┌─────────────────────────┐
-                    │      Next.js Frontend   │
-                    └────────────┬────────────┘
-                                 │
-                                 ▼
-                    ┌─────────────────────────┐
-                    │     FastAPI Gateway     │
-                    └────────────┬────────────┘
-                                 │
-         ┌───────────────┬────────┴────────┬───────────────┐
-         ▼               ▼                 ▼               ▼
-
-   ETL Engine     Workflow Engine    AI Services     SaaS Platform
-
-         ▼               ▼                 ▼               ▼
-
-      Spark         Kafka Streams      Analytics      Governance
-
-                     ▼
-              PostgreSQL + Redis
-```
+- Spark-inspired Distributed Compute
+- Kafka-inspired Streaming
+- Workflow Orchestration
+- ETL Engine
 
 ---
 
-# Project Structure
+## AI Platform
 
-```
-DataPilot/
-
-apps/
- ├── api-gateway/
- └── web/
-
-libs/
- ├── database/
- ├── shared/
- ├── auth/
- ├── analytics/
- └── common/
-
-docs/
-
-docker/
-
-scripts/
-
-tests/
-```
-
----
-
-# Platform Capabilities
-
-- End-to-End Data Engineering
-- Enterprise Metadata Management
-- Distributed Data Processing
-- Real-Time Event Streaming
-- AI-Powered SQL Generation
-- Enterprise Data Governance
-- Data Quality Monitoring
-- Executive Business Intelligence
-- Predictive Analytics
+- AI SQL Copilot
+- AutoML Foundation
+- Explainable AI
+- Forecasting
 - Decision Intelligence
-- Multi-Tenant SaaS Management
-- Enterprise Security
-- Platform Operations
 
 ---
 
-# Key Features
-
-- Enterprise-grade architecture
-- Modular monorepo design
-- Scalable backend services
-- Production-inspired frontend
-- Glassmorphism dashboard UI
-- AI-assisted workflows
-- Secure RBAC
-- Comprehensive governance
-- Executive reporting
-- Production operations center
-
----
-
-# Project Statistics
+# 📈 Project Statistics
 
 | Metric | Value |
-|----------|--------|
-| Development Phases | 15 |
-| Enterprise Modules | 15+ |
-| Backend Test Cases | **124 Passing** |
-| Frontend Routes | 32+ |
-| ORM Models | 240+ |
-| REST APIs | 350+ |
-| Dashboard Modules | 80+ |
-| Database Migrations | 15 |
-| Platform Domains | 12+ |
+|---------|------:|
+| Development Phases | **15** |
+| Enterprise Modules | **15+** |
+| Backend Tests | **124 Passing** |
+| Frontend Routes | **32+** |
+| ORM Models | **240+** |
+| REST API Endpoints | **350+** |
+| Database Migrations | **15** |
+| Platform Domains | **12+** |
 
 ---
 
-# Engineering Focus
-
-This project demonstrates experience in:
-
-- Enterprise Software Architecture
-- Data Engineering
-- Distributed Systems
-- AI Platform Design
-- Workflow Orchestration
-- Backend Engineering
-- Frontend Dashboard Development
-- Cloud-Native Design
-- SaaS Platform Architecture
-- Data Governance
-- Business Intelligence
-- Platform Operations
-
----
-
-# Future Enhancements
-
-- Kubernetes Deployment
-- Multi-Region High Availability
-- Production Spark Cluster
-- Production Kafka Cluster
-- LLM Agent Orchestration
-- Lakehouse Integration
-- Real-Time AI Copilot
-- Advanced Cost Optimization
-- Enterprise Monitoring Integrations
-
----
-
-# License
-
-This project is licensed under the MIT License.
-
----
-
-<p align="center">
-Built to demonstrate enterprise-scale software architecture, modern data engineering, AI-powered analytics, and production-oriented full-stack development.
-</p>
+> **DataPilot AI is built to demonstrate enterprise software architecture, modern data engineering, AI-assisted analytics, and production-oriented full-stack development in a single integrated platform.**
