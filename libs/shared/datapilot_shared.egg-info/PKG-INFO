@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: datapilot-shared
+Version: 1.0.0
+Summary: Shared modules and schemas for DataPilot AI
+Requires-Dist: pydantic>=2.6.0

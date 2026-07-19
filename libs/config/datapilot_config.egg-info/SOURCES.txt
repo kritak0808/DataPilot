@@ -1,0 +1,8 @@
+pyproject.toml
+datapilot_config/__init__.py
+datapilot_config/settings.py
+datapilot_config.egg-info/PKG-INFO
+datapilot_config.egg-info/SOURCES.txt
+datapilot_config.egg-info/dependency_links.txt
+datapilot_config.egg-info/requires.txt
+datapilot_config.egg-info/top_level.txt

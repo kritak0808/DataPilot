@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: datapilot-security
+Version: 1.0.0
+Summary: Security and Cryptography utilities for DataPilot AI
+Requires-Dist: cryptography>=42.0.5
+Requires-Dist: passlib[bcrypt]>=1.7.4

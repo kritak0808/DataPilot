@@ -1,0 +1,33 @@
+FROM python:3.12-slim
+
+WORKDIR /workspace
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    libpq-dev \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy root requirements and monorepo parts
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy shared libraries and services
+COPY libs/ libs/
+COPY packages/ packages/
+
+# Install libraries in editable/monorepo link mode
+RUN pip install -e libs/config \
+    && pip install -e libs/shared \
+    && pip install -e libs/security \
+    && pip install -e libs/telemetry \
+    && pip install -e libs/database \
+    && pip install -e libs/auth \
+    && pip install -e libs/sdk
+
+# Set runtime variables
+ENV PYTHONUNBUFFERED=1
+ENV ENVIRONMENT=production
+
+# The child images or compose overrides will copy their code to /workspace/app and run main:app

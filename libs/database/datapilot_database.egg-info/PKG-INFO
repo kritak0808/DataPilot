@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: datapilot-database
+Version: 1.0.0
+Summary: Database connection pool and async engine for DataPilot AI
+Requires-Dist: SQLAlchemy[asyncio]>=2.0.28
+Requires-Dist: asyncpg>=0.29.0
+Requires-Dist: datapilot-config

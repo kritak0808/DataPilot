@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: datapilot-telemetry
+Version: 1.0.0
+Summary: Observability, Structured logging, and Tracing for DataPilot AI
+Requires-Dist: structlog>=24.1.0
+Requires-Dist: opentelemetry-api>=1.23.0
+Requires-Dist: opentelemetry-sdk>=1.23.0
+Requires-Dist: opentelemetry-instrumentation-fastapi>=0.44b0

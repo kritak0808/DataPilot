@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datapilot-security"
+version = "1.0.0"
+description = "Security and Cryptography utilities for DataPilot AI"
+dependencies = [
+    "cryptography>=42.0.5",
+    "passlib[bcrypt]>=1.7.4"
+]

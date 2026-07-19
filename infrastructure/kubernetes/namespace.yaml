@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: datapilot-system
+  labels:
+    name: datapilot-system
+    security: tier-1
