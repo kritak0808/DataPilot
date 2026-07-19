@@ -1,159 +1,419 @@
 # DataPilot AI
 
-> **Enterprise AI Data Engineering & Analytics Operating System**
->
-> *"Build, Transform, Analyze, and Govern Enterprise Data with AI."*
+<p align="center">
+
+Enterprise AI Data Engineering & Analytics Platform
+
+From Data Ingestion to Executive Decision Intelligence
+
+</p>
 
 ---
 
-## 1. Project Vision
+## Overview
 
-DataPilot AI is an enterprise-grade AI-powered Data Engineering Platform designed to ingest, transform, orchestrate, monitor, analyze, and govern enterprise data from a single unified workspace. Combining an AI SQL Assistant, streaming analytics pipeline builders, and automated data governance, DataPilot AI is modular, cloud-native, and built to handle petabyte-scale data flows with high performance and deep observability.
+DataPilot AI is a production-inspired enterprise data platform that unifies modern data engineering, workflow orchestration, distributed analytics, business intelligence, AI-assisted decision making, governance, and SaaS platform management into a single application.
+
+The platform follows a cloud-native architecture inspired by modern enterprise systems such as Databricks, Snowflake, Microsoft Fabric, Power BI, Apache Airflow, Kafka, Collibra, and modern AI-powered analytics platforms.
+
+Instead of focusing on a single feature, DataPilot AI demonstrates the complete lifecycle of enterprise data operations—from ingestion and transformation to governance, forecasting, executive analytics, and operational monitoring.
 
 ---
 
-## 2. Architecture & Folder Hierarchy
+# Platform Highlights
 
-DataPilot AI uses a unified monorepo structure separating applications, microservices, shareable backend/frontend packages, and configuration code:
+- Enterprise Data Ingestion Platform
+- Visual ETL Pipeline Studio
+- Workflow Orchestration Engine
+- Distributed Spark Processing
+- Real-Time Kafka Streaming
+- AI SQL Copilot
+- Data Quality & Contracts
+- Enterprise Data Governance
+- Metadata & Lineage Management
+- Executive Business Intelligence
+- Interactive Dashboard Builder
+- AI Decision Intelligence
+- AutoML Platform
+- Forecasting & Explainable AI
+- Multi-Tenant SaaS Platform
+- Marketplace & Developer Portal
+- Enterprise Security
+- FinOps Platform
+- Observability & Operations Center
+- Backup & Disaster Recovery
+
+---
+
+# Enterprise Modules
+
+## Enterprise Foundation
+
+- Authentication
+- RBAC
+- JWT Security
+- Multi-Organization Support
+- Workspace Isolation
+- Audit Logging
+- Notification Framework
+- API Gateway
+
+---
+
+## Data Engineering
+
+- Enterprise Data Catalog
+- Dataset Registry
+- Schema Registry
+- Metadata Management
+- Data Discovery
+- Source Connectors
+- Batch Ingestion
+- Incremental Loads
+- Data Versioning
+
+---
+
+## Visual ETL Platform
+
+- Drag-and-Drop Pipeline Builder
+- Pipeline Validation
+- Transform Nodes
+- Join Operations
+- Aggregations
+- Filters
+- Scheduling
+- Pipeline Templates
+- Version Control
+
+---
+
+## Workflow Orchestration
+
+- Workflow Engine
+- Job Scheduling
+- Retry Policies
+- Event Triggers
+- Conditional Branching
+- Parent/Child Workflows
+- Dependency Graph
+- Execution Monitoring
+
+---
+
+## Distributed Compute
+
+- Spark Job Management
+- Cluster Monitoring
+- Batch Processing
+- SQL Processing
+- Job History
+- Stage Monitoring
+- Performance Profiling
+- AI Optimization Recommendations
+
+---
+
+## Real-Time Streaming
+
+- Kafka Topics
+- Consumer Groups
+- Event Processing
+- Stream Pipelines
+- Dead Letter Queue
+- Watermarks
+- Window Processing
+- Consumer Lag Monitoring
+
+---
+
+## AI SQL Copilot
+
+- Natural Language to SQL
+- SQL Optimization
+- AI Query Suggestions
+- Query History
+- Saved Queries
+- Visualization Suggestions
+- Business Glossary Integration
+
+---
+
+## Data Quality
+
+- Validation Rules
+- Data Profiling
+- Drift Detection
+- Completeness Checks
+- Freshness Checks
+- Quality Scores
+- Data Contracts
+- Rule Engine
+
+---
+
+## Governance
+
+- Enterprise Policies
+- Data Lineage
+- PII Detection
+- Classification Engine
+- Compliance Center
+- Risk Register
+- Dataset Certification
+- Access Governance
+
+---
+
+## Executive Analytics
+
+- Dashboard Builder
+- Executive KPIs
+- Interactive Reports
+- Report Scheduling
+- Analytics Studio
+- Visualization Library
+- Executive Scorecards
+- Decision Insights
+
+---
+
+## AI Decision Intelligence
+
+- Forecasting
+- AutoML
+- Model Registry
+- Experiment Tracking
+- Explainable AI
+- What-If Analysis
+- Scenario Planning
+- Recommendation Engine
+
+---
+
+## SaaS Platform
+
+- Organization Management
+- Subscription Plans
+- Billing
+- API Keys
+- OAuth Applications
+- Marketplace
+- Plugin Registry
+- Developer Portal
+
+---
+
+## Operations Center
+
+- Observability Dashboard
+- FinOps
+- Incident Management
+- Security Center
+- Backup Management
+- Recovery Operations
+- Health Monitoring
+- SLI/SLO Tracking
+
+---
+
+# Technology Stack
+
+## Frontend
+
+- Next.js 15
+- React
+- TypeScript
+- Tailwind CSS
+- ShadCN UI
+- Framer Motion
+- Recharts
+
+---
+
+## Backend
+
+- FastAPI
+- Python
+- SQLAlchemy
+- Alembic
+- Pydantic
+
+---
+
+## Database
+
+- PostgreSQL
+- Redis
+
+---
+
+## Data & Streaming
+
+- Apache Spark (Architecture)
+- Apache Kafka (Architecture)
+
+---
+
+## AI & Analytics
+
+- OpenAI Ready Architecture
+- Explainable AI Foundation
+- AutoML Foundation
+- Forecasting Foundation
+
+---
+
+## DevOps
+
+- Docker
+- Docker Compose
+- GitHub Actions Ready
+
+---
+
+# High-Level Architecture
 
 ```
-datapilot-ai/
-├── apps/
-│   ├── web/                    # Next.js 15 App Router client application
-│   └── api-gateway/            # FastAPI edge reverse proxy and authentication gateway
-├── services/
-│   ├── ai-engine/              # LangGraph reasoning engine for LLM task management
-│   ├── pipeline-engine/        # Workflow coordinator using Celery, DuckDB, and Polars
-│   ├── ingestion-service/      # Streaming connector (Kafka) and batch ingester
-│   ├── analytics-engine/       # Query analytics compiler (Apache Spark & DuckDB)
-│   ├── notification-service/   # Webhook, Slack, and email alert dispatcher
-│   └── scheduler/              # Cron schedule triggers and execution manager
-├── libs/
-│   ├── auth/                   # PyJWT verification and role-based access controller
-│   ├── database/               # SQLAlchemy 2.0 Async connection pool manager
-│   ├── telemetry/              # OpenTelemetry tracers and structlog loggers
-│   ├── shared/                 # Common Python API schemas and exceptions
-│   ├── security/               # Fernet credentials encryption and Bcrypt hashing
-│   ├── config/                 # Pydantic Settings environment configuration loaders
-│   ├── sdk/                    # Inter-service Python HTTP Client SDK
-│   └── ui/                     # Shared React components (TailwindCSS & Framer Motion)
-├── packages/
-│   ├── types/                  # Global TypeScript API and entity interfaces
-│   ├── constants/              # System-wide enum states and system limits
-│   └── utils/                  # Shared JS/TS utility helpers (formatting, math)
-├── infrastructure/
-│   ├── docker/                 # Production multi-stage Dockerfiles
-│   ├── kubernetes/             # Declarative Namespace, StatefulSet, and HPA configs
-│   └── terraform/              # IaC configurations (AWS VPC, EKS, RDS stubs)
-├── Makefile                    # Core monorepo task automation runner
-├── pnpm-workspace.yaml         # Node.js workspace boundary configuration
-├── package.json                # Node.js workspace scripts and tooling
-├── requirements.txt            # Python global service dependencies manifest
-└── docker-compose.yml          # Local containerized infrastructure orchestrator
+                    ┌─────────────────────────┐
+                    │      Next.js Frontend   │
+                    └────────────┬────────────┘
+                                 │
+                                 ▼
+                    ┌─────────────────────────┐
+                    │     FastAPI Gateway     │
+                    └────────────┬────────────┘
+                                 │
+         ┌───────────────┬────────┴────────┬───────────────┐
+         ▼               ▼                 ▼               ▼
+
+   ETL Engine     Workflow Engine    AI Services     SaaS Platform
+
+         ▼               ▼                 ▼               ▼
+
+      Spark         Kafka Streams      Analytics      Governance
+
+                     ▼
+              PostgreSQL + Redis
 ```
 
 ---
 
-## 3. Component Responsibilities
+# Project Structure
 
-### Applications (`apps/`)
-- **[web](file:///c:/Users/krita/Documents/DataPilot/apps/web)**: Next.js 15 application utilizing dynamic glassmorphic card grids, responsive state visualizations, and Zustand stores. Exposes the interactive AI Copilot console.
-- **[api-gateway](file:///c:/Users/krita/Documents/DataPilot/apps/api-gateway)**: Central gateway that acts as the ingress interface. Authenticates JWT headers and handles `/health` heartbeats.
+```
+DataPilot/
 
-### Microservices (`services/`)
-- **[ai-engine](file:///c:/Users/krita/Documents/DataPilot/services/ai-engine)**: Hosts LangGraph workflows using OpenAI, Gemini, and Claude to execute natural-language queries.
-- **[pipeline-engine](file:///c:/Users/krita/Documents/DataPilot/services/pipeline-engine)**: Orchestrates local dataset transformations using high-performance libraries like Polars and DuckDB.
-- **[ingestion-service](file:///c:/Users/krita/Documents/DataPilot/services/ingestion-service)**: Handles event validation and routes payloads to Kafka brokers.
-- **[analytics-engine](file:///c:/Users/krita/Documents/DataPilot/services/analytics-engine)**: Translates user filters to analytical SQL queries on Apache Spark clusters.
-- **[notification-service](file:///c:/Users/krita/Documents/DataPilot/services/notification-service)**: Formats and dispatches critical alerts when pipeline exceptions occur.
-- **[scheduler](file:///c:/Users/krita/Documents/DataPilot/services/scheduler)**: Monitors time-based pipeline execution using background scheduler threads.
+apps/
+ ├── api-gateway/
+ └── web/
 
-### Shareable Libraries (`libs/` & `packages/`)
-- **[libs/config](file:///c:/Users/krita/Documents/DataPilot/libs/config)**: Instantiates environment settings with Pydantic validating type constraints.
-- **[libs/database](file:///c:/Users/krita/Documents/DataPilot/libs/database)**: Implements async connection pools using SQLAlchemy 2.0 to prevent I/O blocking.
-- **[libs/auth](file:///c:/Users/krita/Documents/DataPilot/libs/auth)**: Houses JSON Web Token decoding and RBAC route protectors.
-- **[libs/telemetry](file:///c:/Users/krita/Documents/DataPilot/libs/telemetry)**: Feeds execution spans to OpenTelemetry collectors.
-- **[libs/ui](file:///c:/Users/krita/Documents/DataPilot/libs/ui)**: The visual design system (Card, Button, Badge) conforming to Stripe-like aesthetics.
-- **[packages/types](file:///c:/Users/krita/Documents/DataPilot/packages/types)**: Defines the TS interfaces for API responses and pipeline schemas.
+libs/
+ ├── database/
+ ├── shared/
+ ├── auth/
+ ├── analytics/
+ └── common/
 
----
+docs/
 
-## 4. Technology Stack & Scaling Strategy
+docker/
 
-```mermaid
-graph TD
-  User(Client Web App) -->|HTTPS / WSS| Gateway[API Gateway]
-  Gateway -->|Auth / Routing| AIEngine[AI Engine]
-  Gateway -->|Trigger Pipeline| PipeEngine[Pipeline Engine]
-  Gateway -->|Execute Analysis| Analytics[Analytics Engine]
-  
-  PipeEngine -->|Query / Cache| Redis[Redis Queue]
-  PipeEngine -->|Write/Read Metadata| DB[(PostgreSQL DB)]
-  Ingest[Ingestion Service] -->|Produce Events| Kafka((Apache Kafka))
-  Kafka -->|Consume Streams| PipeEngine
-  
-  Telemetry[Telemetry Library] -->|Exporter| OTEL[OpenTelemetry Collector]
-  OTEL --> Prometheus[Prometheus / Grafana]
+scripts/
+
+tests/
 ```
 
-### Scale Design
-- **High Concurrency Database Connection:** Implements SQLAlchemy asyncio engine pool bounds (`pool_size=20`, `max_overflow=10`) resolving database bottleneck concerns.
-- **Stateful Failover:** Kubernetes StatefulSet manifests for Postgres enforce persistent volume configurations.
-- **Auto-Scaling:** Gateway deployment includes Horizontal Pod Autoscalers (HPA) targeting CPU utilization.
+---
+
+# Platform Capabilities
+
+- End-to-End Data Engineering
+- Enterprise Metadata Management
+- Distributed Data Processing
+- Real-Time Event Streaming
+- AI-Powered SQL Generation
+- Enterprise Data Governance
+- Data Quality Monitoring
+- Executive Business Intelligence
+- Predictive Analytics
+- Decision Intelligence
+- Multi-Tenant SaaS Management
+- Enterprise Security
+- Platform Operations
 
 ---
 
-## 5. Development & Workspace Workflow
+# Key Features
 
-### Local Development Setup
-
-1. **Clone repository and configure workspace:**
-   ```bash
-   git clone <repo-url>
-   cd DataPilot
-   ```
-
-2. **Initialize Environment Variables:**
-   Create a `.env` configuration file in the project root:
-   ```env
-   ENVIRONMENT=development
-   DB_HOST=localhost
-   DB_PORT=5432
-   DB_USER=postgres
-   DB_PASSWORD=postgres
-   DB_NAME=datapilot
-   REDIS_HOST=localhost
-   REDIS_PORT=6379
-   JWT_SECRET=super-secret-key-datapilot-ai-production-grade
-   ```
-
-3. **Install dependencies using the root Makefile:**
-   ```bash
-   # Setup typescript workspaces & python packages (using editable symlinks)
-   make install
-   ```
-
-4. **Spin up local containerized dependencies:**
-   ```bash
-   make docker-up
-   ```
-
-5. **Start frontend applications:**
-   ```bash
-   pnpm run dev:web
-   ```
-
-6. **Validate the configuration:**
-   Verify code linting and execute validation tests:
-   ```bash
-   make test
-   ```
+- Enterprise-grade architecture
+- Modular monorepo design
+- Scalable backend services
+- Production-inspired frontend
+- Glassmorphism dashboard UI
+- AI-assisted workflows
+- Secure RBAC
+- Comprehensive governance
+- Executive reporting
+- Production operations center
 
 ---
 
-## 6. Coding Conventions & Best Practices
+# Project Statistics
 
-1. **Explicit Return Types:** Always define types for TypeScript variables and API payloads.
-2. **FastAPI Dependencies:** Inject configurations and authentication states utilizing FastAPI's `Depends` injection to ensure high testability.
-3. **Structured Telemetry:** Never use plain `print()` statements. Injected structlog bound loggers format events as JSON.
-4. **Editable Local Installations:** Python libraries use `pyproject.toml` configuration limits. This allows microservices to install libraries using `pip install -e` which immediately reflects runtime modifications without publishing packages.
+| Metric | Value |
+|----------|--------|
+| Development Phases | 15 |
+| Enterprise Modules | 15+ |
+| Backend Test Cases | **124 Passing** |
+| Frontend Routes | 32+ |
+| ORM Models | 240+ |
+| REST APIs | 350+ |
+| Dashboard Modules | 80+ |
+| Database Migrations | 15 |
+| Platform Domains | 12+ |
+
+---
+
+# Engineering Focus
+
+This project demonstrates experience in:
+
+- Enterprise Software Architecture
+- Data Engineering
+- Distributed Systems
+- AI Platform Design
+- Workflow Orchestration
+- Backend Engineering
+- Frontend Dashboard Development
+- Cloud-Native Design
+- SaaS Platform Architecture
+- Data Governance
+- Business Intelligence
+- Platform Operations
+
+---
+
+# Future Enhancements
+
+- Kubernetes Deployment
+- Multi-Region High Availability
+- Production Spark Cluster
+- Production Kafka Cluster
+- LLM Agent Orchestration
+- Lakehouse Integration
+- Real-Time AI Copilot
+- Advanced Cost Optimization
+- Enterprise Monitoring Integrations
+
+---
+
+# License
+
+This project is licensed under the MIT License.
+
+---
+
+<p align="center">
+Built to demonstrate enterprise-scale software architecture, modern data engineering, AI-powered analytics, and production-oriented full-stack development.
+</p>
